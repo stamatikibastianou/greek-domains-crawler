@@ -1,0 +1,32 @@
+[
+  {
+    "wave": 1,
+    "checked": 5461,
+    "new_greek": 3119,
+    "total_greek": 3119
+  },
+  {
+    "wave": 2,
+    "checked": 4894,
+    "new_greek": 1935,
+    "total_greek": 5054
+  },
+  {
+    "wave": 3,
+    "checked": 1517,
+    "new_greek": 942,
+    "total_greek": 5996
+  },
+  {
+    "wave": 4,
+    "checked": 763,
+    "new_greek": 494,
+    "total_greek": 6490
+  },
+  {
+    "wave": 5,
+    "checked": 339,
+    "new_greek": 226,
+    "total_greek": 6716
+  }
+]
